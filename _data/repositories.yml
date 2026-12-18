@@ -1,14 +1,17 @@
 github_users:
-  - torvalds
-  - alshedivat
+  - agussomacal
 
 repo_description_lines_max: 2
 
 github_repos:
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - twbs/bootstrap
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - mathjax/MathJax
-  - jpswalsh/academicons
+  - agussomacal/Automatall
+  - agussomacal/GluonSlides
+  - agussomacal/smooth-sciml
+  - agussomacal/SubCellResolution
+  - agussomacal/CityPollutionModeling
+  - agussomacal/NonLinearRBA4PDEs
+  - agussomacal/ROMHighContrast
+  - agussomacal/ConDiPINN
+  - agussomacal/L-ODEfind
+  - agussomacal/PerplexityLab
+  - agussomacal/presentations

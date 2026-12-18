@@ -1,115 +1,188 @@
 ---
 ---
 
-@string{aps = {American Physical Society,}}
-
-@book{einstein1920relativity,
-  title     = {Relativity: the Special and General Theory},
-  author    = {Einstein, Albert},
-  year      = {1920},
-  publisher = {Methuen & Co Ltd},
-  html      = {relativity.html}
+@unpublished{nouySomacalMomentumNGD2026,
+  title       = {Natural Gradient Descent with Momentum},
+  author      = {Nouy, Anthony and Somacal, Agustín},
+  year        = {2026},
+  note        = {Manuscript in preparation},
+  slides      = {https://github.com/agussomacal/presentations/blob/main/2025%20-%2011%20-%20MORTech%20-%20MomentumNGD/MORTech25Somacal.pdf}
 }
 
-@book{einstein1956investigations,
+@article{cohenHighOrderRecovery2025,
+  abbr        = {M2AN},
   bibtex_show = {true},
-  title       = {Investigations on the Theory of the Brownian Movement},
-  author      = {Einstein, Albert},
-  year        = {1956},
-  publisher   = {Courier Corporation},
-  preview     = {brownian-motion.gif}
+  selected    = {true},
+  title       = {High Order Recovery of Geometric Interfaces from Cell-Average Data},
+  author      = {Cohen, Albert and Mula, Olga and Somacal, Agustín},
+  journal     = {ESAIM: Mathematical Modelling and Numerical Analysis},
+  volume      = {59},
+  number      = {2},
+  pages       = {693--727},
+  year        = {2025},
+  month       = {mar},
+  doi         = {10.1051/m2an/2024068},
+  arxiv       = {2402.00946},
+  pdf         = {https://www.esaim-m2an.org/articles/m2an/pdf/2025/02/m2an240052.pdf},
+  code        = {https://github.com/agussomacal/SubCellResolution},
+  poster      = {https://github.com/agussomacal/SubCellResolution/blob/master/Posters/SubCell_Poster_Khipu.pdf},
+  slides      = {https://github.com/agussomacal/SubCellResolution/blob/master/Slides/ICIAM_Subcell.pdf},
+  preview     = {subcell_interfaces.png},
+  abstract    = {We consider the problem of recovering characteristic functions u := χ_Ω from cell-average data on a coarse grid, and where Ω is a compact set of ℝ^d. This task arises in very different contexts such as image processing, inverse problems, and the accurate treatment of interfaces in finite volume schemes. While linear recovery methods are known to perform poorly, nonlinear strategies based on local reconstructions of the jump interface Γ := ∂Ω by geometrically simpler interfaces may offer significant improvements. We study two main families of local reconstruction schemes, the first one based on nonlinear least-squares fitting, the second one based on the explicit computation of a polynomial-shaped curve fitting the data, which yields simpler numerical computations and high order geometric fitting. For each of them, we derive a general theoretical framework which allows us to control the recovery error by the error of best approximation up to a fixed multiplicative constant. Numerical tests in 2d illustrate the expected approximation order of these strategies. Several extensions are discussed, in particular the treatment of piecewise smooth interfaces with corners.}
 }
 
-@article{einstein1950meaning,
-  abbr        = {AJP},
+@article{dolbeaultStateEstimationUrban2024,
+  abbr        = {ACSE},
   bibtex_show = {true},
-  title       = {The meaning of relativity},
-  author      = {Einstein, Albert and Taub, AH},
-  journal     = {American Journal of Physics},
-  volume      = {18},
-  number      = {6},
-  pages       = {403--404},
-  year        = {1950},
-  publisher   = {American Association of Physics Teachers}
+  title       = {State Estimation of Urban Air Pollution with Statistical, Physical, and Super-Learning Graph Models},
+  author      = {Dolbeault, Matthieu and Mula, Olga and Somacal, Agustín},
+  journal     = {Advances in Computational Science and Engineering},
+  volume      = {2},
+  number      = {2},
+  pages       = {130--151},
+  year        = {2024},
+  doi         = {10.3934/acse.2024008},
+  arxiv       = {2402.02812},
+  code        = {https://github.com/agussomacal/CityPollutionModeling},
+  poster      = {https://github.com/agussomacal/CityPollutionModeling/blob/main/poster/PollutionPoster.pdf},
+  abstract    = {We consider the problem of real-time reconstruction of urban air pollution maps. The task is challenging due to the heterogeneous sources of available data, the scarcity of direct measurements, the presence of noise, and the large surfaces that need to be considered. In this work, we introduce different reconstruction methods based on posing the problem on city graphs. Our strategies can be classified as fully data-driven, physics-driven, or hybrid, and we combine them with super-learning models. The performance of the methods is tested in the case of the inner city of Paris, France.}
 }
 
-@article{PhysRev.47.777,
-  abbr              = {PhysRev},
-  title             = {Can Quantum-Mechanical Description of Physical Reality Be Considered Complete?},
-  author            = {Einstein*†, A. and Podolsky*, B. and Rosen*, N.},
-  abstract          = {In a complete theory there is an element corresponding to each element of reality. A sufficient condition for the reality of a physical quantity is the possibility of predicting it with certainty, without disturbing the system. In quantum mechanics in the case of two physical quantities described by non-commuting operators, the knowledge of one precludes the knowledge of the other. Then either (1) the description of reality given by the wave function in quantum mechanics is not complete or (2) these two quantities cannot have simultaneous reality. Consideration of the problem of making predictions concerning a system on the basis of measurements made on another system that had previously interacted with it leads to the result that if (1) is false then (2) is also false. One is thus led to conclude that the description of reality as given by a wave function is not complete.},
-  journal           = {Phys. Rev.},
-  location          = {New Jersey},
-  volume            = {47},
-  issue             = {10},
-  pages             = {777--780},
-  numpages          = {0},
-  year              = {1935},
-  month             = {May},
-  publisher         = aps,
-  doi               = {10.1103/PhysRev.47.777},
-  url               = {https://link.aps.org/doi/10.1103/PhysRev.47.777},
-  html              = {https://journals.aps.org/pr/abstract/10.1103/PhysRev.47.777},
-  pdf               = {example_pdf.pdf},
-  altmetric         = {248277},
-  dimensions        = {true},
-  google_scholar_id = {qyhmnyLat1gC},
-  video             = {https://www.youtube-nocookie.com/embed/aqz-KE-bpKQ},
-  additional_info   = {. *More Information* can be [found here](https://github.com/alshedivat/al-folio/)},
-  annotation        = {* Example use of superscripts<br>† Albert Einstein},
-  selected          = {true},
-  inspirehep_id     = {3255}
-}
-
-@article{einstein1905molekularkinetischen,
-  title     = {{\"U}ber die von der molekularkinetischen Theorie der W{\"a}rme geforderte Bewegung von in ruhenden Fl{\"u}ssigkeiten suspendierten Teilchen},
-  author    = {Einstein, A.},
-  journal   = {Annalen der physik},
-  volume    = {322},
-  number    = {8},
-  pages     = {549--560},
-  year      = {1905},
-  publisher = {Wiley Online Library}
-}
-
-@article{einstein1905movement,
-  abbr    = {Ann. Phys.},
-  title   = {Un the movement of small particles suspended in statiunary liquids required by the molecular-kinetic theory 0f heat},
-  author  = {Einstein, A.},
-  journal = {Ann. Phys.},
-  volume  = {17},
-  pages   = {549--560},
-  year    = {1905}
-}
-
-@article{einstein1905electrodynamics,
-  title  = {On the electrodynamics of moving bodies},
-  author = {Einstein, A.},
-  year   = {1905}
-}
-
-@article{einstein1905photoelectriceffect,
+@phdthesis{somacalModelReduction2024,
+  abbr        = {PhD},
   bibtex_show = {true},
-  abbr        = {Ann. Phys.},
-  title       = {{{\"U}ber einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt}},
-  author      = {Albert Einstein},
-  abstract    = {This is the abstract text.},
-  journal     = {Ann. Phys.},
-  volume      = {322},
-  number      = {6},
-  pages       = {132--148},
-  year        = {1905},
-  doi         = {10.1002/andp.19053220607},
-  award       = {Albert Einstein receveid the **Nobel Prize in Physics** 1921 *for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect*},
-  award_name  = {Nobel Prize}
+  title       = {Model Reduction for Forward Simulation and Inverse Problems: Towards Non-Linear Approaches},
+  author      = {Somacal, Agustín},
+  school      = {Sorbonne Université},
+  year        = {2024},
+  month       = {may},
+  hal         = {tel-04646204},
+  html        = {https://theses.hal.science/tel-04646204},
+  slides      = {https://github.com/agussomacal/presentations/blob/main/2024%20-%2005%20-%20PhDDefense/DefenseSlides.pdf},
+  additional_info = {. Supervised by Albert Cohen and Olga Mula}
 }
 
-@book{przibram1967letters,
+@article{cohenNonlinearCompressiveReduced2023,
+  abbr        = {CR Méca},
   bibtex_show = {true},
-  title       = {Letters on wave mechanics},
-  author      = {Einstein, Albert and Schrödinger, Erwin and Planck, Max and Lorentz, Hendrik Antoon and Przibram, Karl},
-  year        = {1967},
-  publisher   = {Vision},
-  preview     = {wave-mechanics.gif},
-  abbr        = {Vision}
+  selected    = {true},
+  title       = {Nonlinear Compressive Reduced Basis Approximation for PDE's},
+  author      = {Cohen, Albert and Farhat, Charbel and Maday, Yvon and Somacal, Agustín},
+  journal     = {Comptes Rendus. Mécanique},
+  volume      = {351},
+  number      = {S1},
+  pages       = {1--18},
+  year        = {2023},
+  month       = {sep},
+  doi         = {10.5802/crmeca.191},
+  hal         = {hal-04031976},
+  code        = {https://github.com/agussomacal/NonLinearRBA4PDEs},
+  abstract    = {Linear model reduction techniques design offline low-dimensional subspaces that are tailored to the approximation of solutions to a parameterized partial differential equation, for the purpose of fast online numerical simulations. These methods, such as the POD or Reduced Basis (RB) methods, are very effective when the family of solutions has fast-decaying Karhunen-Loève eigenvalues or Kolmogorov widths, reflecting the approximability by finite-dimensional linear spaces. On the other hand, they become ineffective when these quantities have a slow decay, in particular for families of solutions to hyperbolic transport equations with parameter-dependent shock positions. The objective of this work is to explore the ability of nonlinear model reduction to circumvent this particular situation. To this end, we first describe particular notions of non-linear widths that have a substantially faster decay for the aforementioned families. Then, we discuss a systematic approach for achieving better performance via a non-linear reconstruction from the first coordinates of a linear reduced model approximation, thus allowing us to stay in the same "classical" framework of projection-based model reduction. We analyze the approach and report on its performance for a simple and yet instructive univariate test case.}
+}
+
+@article{cohenReducedOrderModeling2023,
+  abbr        = {M2AN},
+  bibtex_show = {true},
+  title       = {Reduced Order Modeling for Elliptic Problems with High Contrast Diffusion Coefficients},
+  author      = {Cohen, Albert and Dahmen, Wolfgang and Dolbeault, Matthieu and Somacal, Agustín},
+  journal     = {ESAIM: Mathematical Modelling and Numerical Analysis},
+  volume      = {57},
+  number      = {5},
+  pages       = {2775--2802},
+  year        = {2023},
+  month       = {sep},
+  doi         = {10.1051/m2an/2023013},
+  hal         = {hal-03549810},
+  code        = {https://github.com/agussomacal/ROMHighContrast},
+  abstract    = {We consider a parametric elliptic PDE with a scalar piecewise constant diffusion coefficient taking arbitrary positive values on fixed subdomains. This problem is not uniformly elliptic, as the contrast can be arbitrarily high, contrary to the Uniform Ellipticity Assumption (UEA) that is commonly made on parametric elliptic PDEs. We construct reduced model spaces that approximate uniformly well all solutions with estimates in relative error that are independent of the contrast level. These estimates are sub-exponential in the reduced model dimension, yet exhibiting the curse of dimensionality as the number of subdomains grows. Similar estimates are obtained for the Galerkin projection, as well as for the state estimation and parameter estimation inverse problems. A key ingredient in our construction and analysis is the study of the convergence towards limit solutions of stiff problems when diffusion tends to infinity in certain domains.}
+}
+
+@article{beguinetDeepLearningbasedSchemes2023,
+  abbr        = {ESAIM Proc},
+  bibtex_show = {true},
+  title       = {Deep Learning-Based Schemes for Singularly Perturbed Convection-Diffusion Problems},
+  author      = {Beguinet, Adrien and Ehrlacher, Virginie and Flenghi, Roberta and Fuente, Maria and Mula, Olga and Somacal, Agustín},
+  journal     = {ESAIM: Proceedings and Surveys},
+  volume      = {73},
+  pages       = {48--67},
+  year        = {2023},
+  doi         = {10.1051/proc/202373048},
+  arxiv       = {2205.04779},
+  code        = {https://github.com/agussomacal/ConDiPINN},
+  abstract    = {Deep learning-based numerical schemes such as Physically Informed Neural Networks (PINNs) have recently emerged as an alternative to classical numerical schemes for solving Partial Differential Equations (PDEs). They are very appealing at first sight because implementing vanilla versions of PINNs based on strong residual forms is easy, and neural networks offer very high approximation capabilities. However, when the PDE solutions are low regular, an expert insight is required to build deep learning formulations that do not incur in variational crimes. Optimization solvers are also significantly challenged, and can potentially spoil the final quality of the approximated solution due to the convergence to bad local minima, and bad generalization capabilities. In this paper, we present an exhaustive numerical study of the merits and limitations of these schemes when solutions exhibit low-regularity, and compare performance with respect to more benign cases when solutions are very smooth. As a support for our study, we consider singularly perturbed convection-diffusion problems where the regularity of solutions typically degrades as certain multiscale parameters go to zero.}
+}
+
+@article{cohenNonlinearApproximationSpaces2023,
+  abbr        = {AA},
+  bibtex_show = {true},
+  selected    = {true},
+  title       = {Nonlinear Approximation Spaces for Inverse Problems},
+  author      = {Cohen, Albert and Dolbeault, Matthieu and Mula, Olga and Somacal, Agustín},
+  journal     = {Analysis and Applications},
+  volume      = {21},
+  number      = {01},
+  pages       = {217--253},
+  year        = {2023},
+  month       = {jan},
+  doi         = {10.1142/S0219530522400140},
+  arxiv       = {2209.09314},
+  code        = {https://github.com/agussomacal/SubCellResolution},
+  abstract    = {This paper is concerned with the ubiquitous inverse problem of recovering an unknown function u from finitely many measurements possibly affected by noise. In recent years, inversion methods based on linear approximation spaces were introduced with certified recovery bounds. It is however known that linear spaces become ineffective for approximating simple and relevant families of functions, such as piecewise smooth functions that typically occur in hyperbolic PDEs (shocks) or images (edges). For such families, nonlinear spaces are known to significantly improve the approximation performance. The first contribution of this paper is to provide with certified recovery bounds for inversion procedures based on nonlinear approximation spaces. The second contribution is the application of this framework to the recovery of general bidimensional shapes from cell-average data. We also discuss how the application of our results to n-term approximation relates to classical results in compressed sensing.}
+}
+
+@article{somacalUncoveringDifferentialEquations2022,
+  abbr        = {PRE},
+  bibtex_show = {true},
+  selected    = {true},
+  title       = {Uncovering Differential Equations from Data with Hidden Variables},
+  author      = {Somacal, Agustín and Barrera, Yamila and Boechi, Leonardo and Jonckheere, Matthieu and Lefieux, Vincent and Picard, Dominique and Smucler, Ezequiel},
+  journal     = {Physical Review E},
+  volume      = {105},
+  number      = {5},
+  pages       = {054209},
+  year        = {2022},
+  month       = {may},
+  doi         = {10.1103/PhysRevE.105.054209},
+  arxiv       = {2002.02250},
+  code        = {https://github.com/agussomacal/L-ODEfind},
+  abstract    = {SINDy is a method for learning system of differential equations from data by solving a sparse linear regression optimization problem. In this article, we propose an extension of the SINDy method that learns systems of differential equations in cases where some of the variables are not observed. Our extension is based on regressing a higher order time derivative of a target variable onto a dictionary of functions that includes lower order time derivatives of the target variable. We evaluate our method by measuring the prediction accuracy of the learned dynamical systems on synthetic data and on a real data-set of temperature time series provided by the Réseau de Transport d'Électricité (RTE). Our method provides high quality short-term forecasts and it is orders of magnitude faster than competing methods for learning differential equations with latent variables.}
+}
+
+@article{barreraClusteringHighDimensional2021,
+  abbr        = {IJAR},
+  bibtex_show = {true},
+  title       = {Clustering High Dimensional Meteorological Scenarios: Results and Performance Index},
+  author      = {Barrera, Yamila and Boechi, Leonardo and Jonckheere, Matthieu and Lefieux, Vincent and Picard, Dominique and Smucler, Ezequiel and Somacal, Agustín and Umfurer, Alfredo},
+  journal     = {International Journal of Approximate Reasoning},
+  volume      = {139},
+  pages       = {1--11},
+  year        = {2021},
+  month       = {dec},
+  doi         = {10.1016/j.ijar.2021.08.007},
+  arxiv       = {2012.07487}
+}
+
+@mastersthesis{somacalIntegracionRedes2018,
+  abbr        = {MSc},
+  title       = {Integración de información en redes biológicas},
+  author      = {Somacal, Agustín},
+  school      = {Universidad de Buenos Aires},
+  year        = {2018},
+  code        = {https://github.com/agussomacal/bio-integration},
+  additional_info = {. Supervised by Ariel Chernomoretz}
+}
+
+@article{vasquezAnhystereticRemanentMagnetization2018,
+  abbr        = {SGG},
+  bibtex_show = {true},
+  title       = {Anhysteretic Remanent Magnetization: Model of Grain Size Distribution of Spherical Magnetite Grains},
+  author      = {Vasquez, Carlos A. and Sapienza, Facundo F. and Somacal, Agustín and Fazzito, Sabrina Y.},
+  journal     = {Studia Geophysica et Geodaetica},
+  volume      = {62},
+  number      = {2},
+  pages       = {339--351},
+  year        = {2018},
+  month       = {apr},
+  doi         = {10.1007/s11200-017-1233-1},
+  abstract    = {A phenomenological model based on a linear relationship between the magnetic coercivity field and the reciprocal of the grain diameter is applied to explain the anhysteretic remanent magnetization (ARM) imparted to artificial samples with different concentrations of a very well characterized magnetite powder. By analyses of scanning electron microscopy images, the spherically shaped single domain synthetic magnetite is found to follow a lognormal grain size distribution with 86 nm of mean diameter. The proposed model, fitted to ARM measurements up to a peak alternating field of 100 mT, yields a very good agreement. The coercivity behaviour predicted by micromagnetism theory disagrees with the experimental results of this work. A likely explanation for the discrepancy is that the magnetite particles, which consist of a mixture of grains in coherent rotation and curling modes, produce similar observations as domain processes.}
 }

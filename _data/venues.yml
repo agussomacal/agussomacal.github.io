@@ -1,9 +1,21 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
+# Badge links for the `abbr` field of entries in _bibliography/papers.bib.
+"M2AN":
+  url: https://www.esaim-m2an.org/
 
-"PhysRev":
-  url: https://journals.aps.org/
+"ESAIM Proc":
+  url: https://www.esaim-proc.org/
 
-"Vision":
-  color: "#009f36"
+"ACSE":
+  url: https://www.aimsciences.org/acse
+
+"AA":
+  url: https://www.worldscientific.com/worldscinet/aa
+
+"PRE":
+  url: https://journals.aps.org/pre/
+
+"IJAR":
+  url: https://www.sciencedirect.com/journal/international-journal-of-approximate-reasoning
+
+"SGG":
+  url: https://link.springer.com/journal/11200

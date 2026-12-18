@@ -56,6 +56,10 @@ on:
       - "!docs/INSTALL.md"
       - "!README.md"
   workflow_dispatch:
+  # the "Render a CV" workflow commits the regenerated PDF with GITHUB_TOKEN, which does not trigger push events
+  workflow_run:
+    workflows: ["Render a CV"]
+    types: [completed]
 
 permissions:
   contents: write

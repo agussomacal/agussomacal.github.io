@@ -1,189 +1,350 @@
+# Source for both the /cv/ page and the PDF CV.
+# The "Render a CV" GitHub workflow turns this file into assets/rendercv/rendercv_output/Agustin_Somacal_CV.pdf with RenderCV.
+# Keep it valid for both renderers: RenderCV only accepts name/headline/location/email/website/social_networks at the top level,
+# and the web page only shows bullet or label/details entries in sections it doesn't know (Teaching, Talks, Posters).
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
-  image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
-
+  name: Agustín Somacal
+  headline: Assistant professor in applied mathematics
+  location: Marne-la-Vallée, France
+  email: name dot family name at enpc.fr
+  website: https://agussomacal.github.io/
   social_networks:
-    - network: X
-      username: AlbertEinstein
     - network: GitHub
-      username: example
-    - network: LinkedIn
-      username: example
-
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+      username: agussomacal
+    - network: ORCID
+      username: 0000-0002-0971-470X
+    - network: Google Scholar
+      username: qCuaX-oAAAAJ
 
   sections:
     Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
+      - institution: Sorbonne Université, Laboratoire Jacques-Louis Lions
+        area: Applied mathematics
+        degree: PhD
         studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
+        location: Paris, France
+        url: https://theses.hal.science/tel-04646204
+        start_date: 2020-10
+        end_date: 2024-05
         highlights:
-          - Description 1.
-          - Description 2.
+          - "Thesis: [Model reduction for forward simulation and inverse problems: towards non-linear approaches](https://theses.hal.science/tel-04646204)"
+          - "Advisors: Albert Cohen and Olga Mula"
 
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
+      - institution: Universidad de Buenos Aires
+        area: Physics (6.5-year program)
+        degree: BSc/MSc
+        studyType: BSc/MSc
+        location: Buenos Aires, Argentina
+        start_date: 2012-03
+        end_date: 2018-11
         highlights:
-          - Description 1.
-          - Description 2.
+          - "Thesis: Integration of information in biological networks"
+          - "Advisor: Ariel Chernomoretz"
+          - "GPA: 9.74/10"
 
     Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+      - company: École nationale des ponts et chaussées
+        position: Hi! Paris AI Fellow
+        location: Marne-la-Vallée, France
+        start_date: 2026-09
         highlights:
-          - Relativity
-          - Description 2.
+          - "Topics: scientific machine learning, reduced order modelling, natural gradient descent"
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
+      - company: École Centrale de Nantes & Laboratoire de Mathématiques Jean Leray
+        position: Postdoctoral researcher
+        location: Nantes, France
+        start_date: 2024-06
+        end_date: 2026-08
         highlights:
-          - Description 1.
-          - Description 2.
+          - "Topics: natural gradient descent, reduced order modelling, optimal sampling"
+          - "Advisor: Anthony Nouy"
 
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
+      - company: Sorbonne Université, Laboratoire Jacques-Louis Lions
+        position: Research engineer
+        location: Paris, France
+        start_date: 2020-01
+        end_date: 2020-09
+        summary: Forward reduced modelling and inverse problems.
 
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
+      - company: Aristas S.R.L.
+        position: Data scientist
+        location: Buenos Aires, Argentina
+        url: https://www.aristas.com.ar/
+        start_date: 2016-09
+        end_date: 2019-12
+        summary: Machine learning and statistical learning.
 
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
+      - company: Universidad de Buenos Aires
+        position: Science communicator
+        location: Buenos Aires, Argentina
+        start_date: 2014-03
+        end_date: 2015-12
+        summary: Explaining physics to society through experiments.
 
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
-        highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
-
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
-
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
+    Teaching:
+      - label: 2020 – 2023
+        details: "Teaching assistant, Sorbonne Université — Python for mathematics ([python.guillod.org](https://python.guillod.org/))"
+      - label: 2015 – 2018
+        details: Teaching assistant, Universidad de Buenos Aires — Complex networks applied to social and biological systems; Electricity and magnetism; Optics and thermodynamics
+      - label: 2018 – 2019
+        details: Tai Chi Chuan teacher, Secretaría de Extensión, Cultura Científica y Bienestar, Universidad de Buenos Aires
 
     Publications:
-      - title: Zur Elektrodynamik bewegter Körper
+      - title: Natural gradient descent with momentum
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
+          - Anthony Nouy
+          - "*Agustín Somacal*"
+        journal: Manuscript in preparation
+        publisher: Manuscript in preparation
+        date: 2026
 
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
+      - title: High order recovery of geometric interfaces from cell-average data
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
+          - Albert Cohen
+          - Olga Mula
+          - "*Agustín Somacal*"
+        journal: "ESAIM: Mathematical Modelling and Numerical Analysis"
+        publisher: "ESAIM: Mathematical Modelling and Numerical Analysis"
+        doi: 10.1051/m2an/2024068
+        date: 2025-03
 
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
+      - title: "Model reduction for forward simulation and inverse problems: towards non-linear approaches"
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
+          - "*Agustín Somacal*"
+        journal: PhD thesis, Sorbonne Université
+        publisher: PhD thesis, Sorbonne Université
+        url: https://theses.hal.science/tel-04646204
+        date: 2024-05
 
-    Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+      - title: State estimation of urban air pollution with statistical, physical, and super-learning graph models
+        authors:
+          - Matthieu Dolbeault
+          - Olga Mula
+          - "*Agustín Somacal*"
+        journal: Advances in Computational Science and Engineering
+        publisher: Advances in Computational Science and Engineering
+        doi: 10.3934/acse.2024008
+        date: 2024
 
-    Languages:
-      - name: German
-        summary: "Native speaker"
+      - title: Nonlinear compressive reduced basis approximation for PDE's
+        authors:
+          - Albert Cohen
+          - Charbel Farhat
+          - Yvon Maday
+          - "*Agustín Somacal*"
+        journal: Comptes Rendus. Mécanique
+        publisher: Comptes Rendus. Mécanique
+        doi: 10.5802/crmeca.191
+        date: 2023-09
 
-      - name: English
-        summary: "Fluent"
+      - title: Reduced order modeling for elliptic problems with high contrast diffusion coefficients
+        authors:
+          - Albert Cohen
+          - Wolfgang Dahmen
+          - Matthieu Dolbeault
+          - "*Agustín Somacal*"
+        journal: "ESAIM: Mathematical Modelling and Numerical Analysis"
+        publisher: "ESAIM: Mathematical Modelling and Numerical Analysis"
+        doi: 10.1051/m2an/2023013
+        date: 2023-09
 
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+      - title: Deep learning-based schemes for singularly perturbed convection-diffusion problems
+        authors:
+          - Adrien Beguinet
+          - Virginie Ehrlacher
+          - Roberta Flenghi
+          - Maria Fuente
+          - Olga Mula
+          - "*Agustín Somacal*"
+        journal: "ESAIM: Proceedings and Surveys"
+        publisher: "ESAIM: Proceedings and Surveys"
+        doi: 10.1051/proc/202373048
+        date: 2023
+
+      - title: Nonlinear approximation spaces for inverse problems
+        authors:
+          - Albert Cohen
+          - Matthieu Dolbeault
+          - Olga Mula
+          - "*Agustín Somacal*"
+        journal: Analysis and Applications
+        publisher: Analysis and Applications
+        doi: 10.1142/S0219530522400140
+        date: 2023-01
+
+      - title: Uncovering differential equations from data with hidden variables
+        authors:
+          - "*Agustín Somacal*"
+          - Yamila Barrera
+          - Leonardo Boechi
+          - Matthieu Jonckheere
+          - Vincent Lefieux
+          - Dominique Picard
+          - Ezequiel Smucler
+        journal: Physical Review E
+        publisher: Physical Review E
+        doi: 10.1103/PhysRevE.105.054209
+        date: 2022-05
+
+      - title: "Clustering high dimensional meteorological scenarios: results and performance index"
+        authors:
+          - Yamila Barrera
+          - Leonardo Boechi
+          - Matthieu Jonckheere
+          - Vincent Lefieux
+          - Dominique Picard
+          - Ezequiel Smucler
+          - "*Agustín Somacal*"
+          - Alfredo Umfurer
+        journal: International Journal of Approximate Reasoning
+        publisher: International Journal of Approximate Reasoning
+        doi: 10.1016/j.ijar.2021.08.007
+        date: 2021-12
+
+      - title: "Anhysteretic remanent magnetization: model of grain size distribution of spherical magnetite grains"
+        authors:
+          - Carlos A. Vasquez
+          - Facundo F. Sapienza
+          - "*Agustín Somacal*"
+          - Sabrina Y. Fazzito
+        journal: Studia Geophysica et Geodaetica
+        publisher: Studia Geophysica et Geodaetica
+        doi: 10.1007/s11200-017-1233-1
+        date: 2018-04
+
+    Talks:
+      - label: Mar 2026
+        details: "CJC-MA 2026 (France) — Natural gradient descent with momentum for physics informed learning"
+      - label: Jan 2026
+        details: "Applied mathematics seminar, LMJL (Nantes, France) — Natural gradient descent with momentum"
+      - label: Nov 2025
+        details: "MORTech 2025 (Zaragoza, Spain) — Contributed talk: Natural gradient descent with momentum for physics informed learning"
+      - label: Oct 2025
+        details: "Séminaire d'Analyse Numérique et Calcul Scientifique (Besançon, France) — Natural gradient descent with momentum"
+      - label: Sep 2025
+        details: "ENUMATH 2025 (Heidelberg, Germany) — Invited minisymposium talk: Natural gradient descent with momentum"
+      - label: Jul 2025
+        details: "Workshop in honour of Albert Cohen (Paris, France) — Plenary talk: Natural gradient descent with momentum"
+      - label: Jun 2025
+        details: "SMAI 2025 (Carcans, France) — Minisymposium organizer (Scientific Machine Learning) and talk: Natural gradient descent with momentum"
+      - label: Oct 2024
+        details: "Applied mathematics seminar, LMJL (Nantes, France) — Non-linear inverse problems and applications to image reconstruction"
+      - label: May 2024
+        details: "Lions-Magenes Days (Pavia, Italy) — High order recovery of geometric interfaces"
+      - label: Aug 2023
+        details: "ICIAM 2023 (Tokyo, Japan) — Invited minisymposium talk: non-linear subcell reconstruction"
+      - label: Aug 2023
+        details: "ICOSAHOM 2023 (Seoul, South Korea) — Edge adaptive schemes and machine learning"
+      - label: Jul 2023
+        details: "CEMRACS 2023: Scientific Machine Learning (Marseille, France) — Invited practical session: Linear and non-linear schemes for forward model reduction"
+      - label: May 2023
+        details: "Math 2 Product (Taormina, Italy) — Invited minisymposium talk: Modeling air pollution at a city scale"
+      - label: "2023"
+        details: "ITECA seminar (Buenos Aires, Argentina) — Métodos lineales y machine learning para modelado de sistemas físicos mediante ecuaciones diferenciales"
+      - label: Sep 2022
+        details: "YAMC 2022 (Arenzano, Italy) — Invited mini-course: Reduced models and ML; talk: Edge adaptive schemes"
+      - label: Jun 2022
+        details: "Curves and Surfaces (Arcachon, France) — Edge adaptive schemes and machine learning"
+      - label: "2022"
+        details: "Séminaire Jeunes Chercheurs de Reims (Reims, France) — Edge adaptive schemes and machine learning for high-accuracy finite volume schemes"
+      - label: "2022"
+        details: "LJLL PhD students' seminar (Paris, France) — Modelling air pollution at a city scale"
+      - label: Jul 2021
+        details: "CEMRACS 2021: Data assimilation and model reduction (Marseille, France) — Invited practical session: Approximation of multivariate functions"
+      - label: "2021"
+        details: "Universidad de Chile PhD students' seminar (virtual) — Non linear reduced models for forward modelling and inverse problems: applications to model air pollution"
+      - label: Nov 2018
+        details: "Annual Conference of the Argentinian Physics Society (Buenos Aires, Argentina) — Multiplex network integration"
+      - label: "2018"
+        details: "Machine learning seminar, Instituto de Cálculo (Buenos Aires, Argentina) — Networks: from communities to learning and biology"
+      - label: "2018"
+        details: "South American Business Forum (Buenos Aires, Argentina) — Invited speaker: Progress. To where?"
+      - label: "2016"
+        details: "Geophysics Communication Meeting (Buenos Aires, Argentina) — Models for artificial magnetization"
+
+    Posters:
+      - label: May 2024
+        details: "Grenoble Artificial Intelligence workshop (Grenoble, France) — State estimation of urban air pollution"
+      - label: Mar 2024
+        details: "Physics of Complex Systems and Global Change (Les Houches, France) — State estimation of urban air pollution"
+      - label: Mar 2023
+        details: "Khipu: AI Latin-American meeting (Montevideo, Uruguay) — Edge adaptive schemes and machine learning"
+      - label: Jul 2021
+        details: "PAISS: Artificial Intelligence Summer School (Grenoble, France) — Edge adaptive schemes and machine learning"
+      - label: Jun 2021
+        details: "Deep learning and partial differential equations (Isaac Newton Institute, UK) — Edge adaptive schemes and machine learning"
+      - label: Jun 2021
+        details: "SMAI 2021 (Montpellier, France) — Edge adaptive schemes and machine learning"
+      - label: Dec 2019
+        details: "Khipu: First Latin-American meeting of Artificial Intelligence (Montevideo, Uruguay) — Uncovering differential equations from data"
+      - label: May 2018
+        details: "Machine Learning Summer School (Buenos Aires, Argentina) — Multiplex network integration"
+      - label: Nov 2016
+        details: "Annual Conference of the Argentinian Physics Society (Tucumán, Argentina) — Grain size distribution of SD magnetite"
+
+    Awards:
+      - name: PhD thesis scholarship
+        title: PhD thesis scholarship
+        awarder: Sorbonne Université, Institut des Sciences du Calcul et des Données (ISCD)
+        date: 2020
+      - name: Hackathon TechTreck — 1st prize in Finance
+        title: Hackathon TechTreck — 1st prize in Finance
+        awarder: Argentina
+        date: 2019
+      - name: UAM-Santander scholarship
+        title: UAM-Santander scholarship
+        awarder: Universidad Autónoma de Madrid
+        summary: One semester of studies.
+        date: 2016
+      - name: Hackathon Agro — 1st prize
+        title: Hackathon Agro — 1st prize
+        awarder: Argentina
+        date: 2016
+      - name: International Collegiate Programming Contest — South American Regionals finalist
+        title: International Collegiate Programming Contest — South American Regionals finalist
+        awarder: ICPC
+        date: 2014
+      - name: III Latin American Olympiad of Astronomy and Astronautics — Silver medal
+        title: III Latin American Olympiad of Astronomy and Astronautics — Silver medal
+        awarder: Brazil
+        date: 2011
+      - name: National Physics Olympiad — 1st prize and highest grade in the theory exam
+        title: National Physics Olympiad — 1st prize and highest grade in the theory exam
+        awarder: Argentina
+        date: 2011
+      - name: XV Iberoamerican Physics Olympiad — Silver medal
+        title: XV Iberoamerican Physics Olympiad — Silver medal
+        awarder: Panamá
+        date: 2010
+      - name: Argentina Astronomy Olympiad — 1st place
+        title: Argentina Astronomy Olympiad — 1st place
+        awarder: Argentina
+        date: 2010
 
     Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
+      - name: Neural Networks and Deep Learning
+        issuer: Coursera
+        url: https://www.coursera.org/learn/neural-networks-deep-learning
+        date: 2023-11
+      - name: Blockchain Fundamentals
+        issuer: edX (UC BerkeleyX)
+        url: https://www.edx.org/professional-certificate/uc-berkeleyx-blockchain-fundamentals
+        date: 2023-07
+      - name: Object-Oriented Programming in R
+        issuer: DataCamp
+        url: https://www.datacamp.com/courses/object-oriented-programming-with-s3-and-r6-in-r
+        date: 2023-01
 
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
-
-    Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
-        highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
-
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
-
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+    Skills:
+      - name: Programming languages
+        keywords: Python, C++, R, Matlab
+        summary: Python, C++, R, Matlab
+      - name: Tools
+        keywords: Linux (Ubuntu/Debian), Git, LaTeX, Unix shell
+        summary: Linux (Ubuntu/Debian), Git, LaTeX, Unix shell
+      - name: Languages
+        keywords: Spanish (native), English (advanced), French (advanced), Italian (advanced), Arabic (elementary)
+        summary: Spanish (native), English (advanced), French (advanced), Italian (advanced), Arabic (elementary)
+      - name: Hobbies
+        keywords: Hiking, Tai Chi Chuan, Writing
+        summary: Hiking, Tai Chi Chuan, Writing
