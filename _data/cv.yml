@@ -1,12 +1,11 @@
 # Source for both the /cv/ page and the PDF CV.
 # The "Render a CV" GitHub workflow turns this file into assets/rendercv/rendercv_output/Agustin_Somacal_CV.pdf with RenderCV.
-# Keep it valid for both renderers: RenderCV only accepts name/headline/location/email/website/social_networks at the top level,
+# Keep it valid for both renderers: RenderCV only accepts name/headline/location/email/website/social_networks/custom_connections at the top level,
 # and the web page only shows bullet or label/details entries in sections it doesn't know (Teaching, Talks, Posters).
 cv:
   name: Agustín Somacal
   headline: Assistant professor in applied mathematics
   location: Marne-la-Vallée, France
-  email: name dot family name at enpc.fr
   website: https://agussomacal.github.io/
   social_networks:
     - network: GitHub
@@ -15,6 +14,11 @@ cv:
       username: 0000-0002-0971-470X
     - network: Google Scholar
       username: qCuaX-oAAAAJ
+  # written in words (not an `email:` field, which must be a real address) so scrapers can't read it
+  custom_connections:
+    - fontawesome_icon: envelope
+      placeholder: name dot family name at enpc.fr
+      url: null
 
   sections:
     Education:
