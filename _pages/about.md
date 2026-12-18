@@ -30,7 +30,7 @@ I'm an applied mathematician working at the interface of numerical analysis and 
 I'm very enthusiastic about science and the possibility of using artificial intelligence to improve society.
 I'm particularly interested in open science and new ways of creating and sharing knowledge.
 
-**Research.** My research currently focuses on developing fast and accurate algorithms to solve forward and inverse problems in the context of partial differential equations combining machine learning and classical teckniques such as reduced order modelling. I'm also interested in optimization methods such as natural gradient descent.
+**Research.** My research currently focuses on developing fast and accurate algorithms to solve forward and inverse problems in the context of partial differential equations combining machine learning and classical techniques such as reduced order modelling. I'm also interested in optimization methods such as natural gradient descent.
 
 **Interests.** Scientific machine learning · Inverse problems · Reduced order modelling · Optimization · Optimal sampling
 
