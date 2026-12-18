@@ -1,0 +1,318 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Non-linear inverse problems and applications to image reconstruction | Agustín Somacal </title> <meta name="author" content="Agustín Somacal"> <meta name="description" content="Séminaire de mathématiques appliquées, Laboratoire de Mathématiques Jean Leray · Nantes, France · 15 Oct 2024"> <meta name="keywords" content="applied mathematics, scientific machine learning, natural gradient descent, reduced order modelling, inverse problems"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 930px;
+  }
+</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%E2%9A%9B%EF%B8%8F&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://agussomacal.github.io/talks/2024-10-15-seminaire-de-mathematiques-appliquees/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> <link rel="stylesheet" href="/assets/al_email_protect/css/email-protect.css"> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> Agustín Somacal </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">about </a> </li> <li class="nav-item "> <a class="nav-link" href="/publications/">publications </a> </li> <li class="nav-item active"> <a class="nav-link" href="/talks/">talks <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/projects/">projects </a> </li> <li class="nav-item "> <a class="nav-link" href="/teaching/">teaching </a> </li> <li class="nav-item "> <a class="nav-link" href="/cv/">CV </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">Non-linear inverse problems and applications to image reconstruction</h1> <p class="post-description">Séminaire de mathématiques appliquées, Laboratoire de Mathématiques Jean Leray · Nantes, France · 15 Oct 2024</p> </header> <article> <p>Joint work with Albert Cohen, Matthieu Dolbeault, Olga Mula.</p> <p><a href="https://github.com/agussomacal/presentations/blob/main/2024%20-%2010%20-%20ALEASeminar/ALEASeminarSlides.pdf" rel="external nofollow noopener" target="_blank">Slides (PDF)</a> · <a href="https://www.math.sciences.univ-nantes.fr/exposes/3340-0" rel="external nofollow noopener" target="_blank">Event page</a></p> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Agustín Somacal. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/assets/al_math/js/mathjax-setup.js"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script> <script async src="https://badge.dimensions.ai/badge.js"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/assets/al_img_tools/js/zoom.js"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+    addBackToTop();
+  </script> <script type="module" src="/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/assets/al_search/js/search-setup.js"></script> <script>
+// get the ninja-keys element
+const ninja = document.querySelector('ninja-keys');
+
+// add the home and posts menu items
+ninja.data = [{
+    id: "nav-about",
+    title: "about",
+    section: "Navigation",
+    handler: () => {
+      window.location.href = "/";
+    },
+  },{id: "nav-publications",
+          title: "publications",
+          description: "Publications in reverse chronological order. See also my Google Scholar profile.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/publications/";
+          },
+        },{id: "nav-talks",
+          title: "talks",
+          description: "Talks, seminars and lectures. Sources for the slides are in my presentations repository.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/talks/";
+          },
+        },{id: "nav-projects",
+          title: "projects",
+          description: "Research lines and the code behind them.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/projects/";
+          },
+        },{id: "nav-teaching",
+          title: "teaching",
+          description: "Courses I have taught or assisted in.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/teaching/";
+          },
+        },{id: "nav-cv",
+          title: "CV",
+          description: "Download the PDF version with the icon on the right.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/cv/";
+          },
+        },{id: "news-our-paper-high-order-recovery-of-geometric-interfaces-from-cell-average-data-with-albert-cohen-and-olga-mula-is-out-in-esaim-m2an-doi",
+          title: 'Our paper High order recovery of geometric interfaces from cell-average data with Albert...',
+          description: "",
+          section: "News",},{id: "news-invited-minisymposium-talk-at-enumath-2025-in-heidelberg",
+          title: 'Invited minisymposium talk at ENUMATH 2025 in Heidelberg.',
+          description: "",
+          section: "News",},{id: "news-talk-at-mortech-2025-in-zaragoza-on-natural-gradient-descent-with-momentum-for-physics-informed-learning",
+          title: 'Talk at MORTech 2025 in Zaragoza on natural gradient descent with momentum for...',
+          description: "",
+          section: "News",},{id: "news-seminar-talk-on-natural-gradient-descent-with-momentum-at-the-laboratoire-de-mathématiques-jean-leray-nantes-slides",
+          title: 'Seminar talk on natural gradient descent with momentum at the Laboratoire de Mathématiques...',
+          description: "",
+          section: "News",},{id: "news-talk-on-natural-gradient-descent-with-momentum-for-physics-informed-learning-at-the-congrès-des-jeunes-chercheur-e-s-en-mathématiques-appliquées-cjc-ma-2026-slides",
+          title: 'Talk on natural gradient descent with momentum for physics informed learning at the...',
+          description: "",
+          section: "News",},{id: "projects-natural-gradient-descent-with-momentum",
+          title: 'Natural gradient descent with momentum',
+          description: "Accelerated natural gradient methods for scientific machine learning and physics-informed learning.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/1_natural_gradient_momentum/";
+            },},{id: "projects-nonlinear-recovery-of-geometric-interfaces",
+          title: 'Nonlinear recovery of geometric interfaces',
+          description: "Certified nonlinear inversion and high order reconstruction of shapes from cell-average data.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/2_interface_recovery/";
+            },},{id: "projects-nonlinear-model-reduction",
+          title: 'Nonlinear model reduction',
+          description: "Reduced models for parametric PDEs beyond linear spaces, for forward simulation and inverse problems.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/3_nonlinear_model_reduction/";
+            },},{id: "projects-urban-air-pollution-state-estimation",
+          title: 'Urban air pollution state estimation',
+          description: "Real-time reconstruction of pollution maps on city graphs with data-driven, physics-driven and hybrid models.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/4_urban_air_pollution/";
+            },},{id: "projects-learning-differential-equations-from-data",
+          title: 'Learning differential equations from data',
+          description: "Discovering dynamical systems when some variables are not observed.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/5_learning_differential_equations/";
+            },},{id: "projects-deep-learning-schemes-for-singularly-perturbed-pdes",
+          title: 'Deep learning schemes for singularly perturbed PDEs',
+          description: "Merits and limitations of PINNs when PDE solutions have low regularity.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/6_pinns_convection_diffusion/";
+            },},{id: "projects-perplexitylab",
+          title: 'PerplexityLab',
+          description: "A Python package for reproducible numerical experiments — explore parameter combinations, run in parallel, cache results and make reports.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/7_perplexitylab/";
+            },},{id: "talks-models-for-artificial-magnetization",
+          title: 'Models for artificial magnetization',
+          description: "Geophysics Communication Meeting · Buenos Aires, Argentina · 2016",
+          section: "Talks",handler: () => {
+              window.location.href = "/talks/2016-01-01-geophysics-communication-meeting/";
+            },},{id: "talks-progress-to-where",
+          title: 'Progress. To where?',
+          description: "South American Business Forum · Buenos Aires, Argentina · 2018",
+          section: "Talks",handler: () => {
+              window.location.href = "/talks/2018-01-01-south-american-business-forum/";
+            },},{id: "talks-networks-from-communities-to-learning-and-biology",
+          title: 'Networks: from communities to learning and biology',
+          description: "Machine learning seminar, Instituto de Cálculo · Buenos Aires, Argentina · 2018",
+          section: "Talks",handler: () => {
+              window.location.href = "/talks/2018-01-02-machine-learning-seminar-instituto-de/";
+            },},{id: "talks-multiplex-network-integration",
+          title: 'Multiplex network integration',
+          description: "Annual Conference of the Argentinian Physics Society · Buenos Aires, Argentina · Nov 2018",
+          section: "Talks",handler: () => {
+              window.location.href = "/talks/2018-11-01-annual-conference-of-the-argentinian/";
+            },},{id: "talks-non-linear-reduced-models-for-forward-modelling-and-inverse-problems-applications-to-model-air-pollution",
+          title: 'Non linear reduced models for forward modelling and inverse problems: applications to model...',
+          description: "Universidad de Chile PhD students&#39; seminar · Virtual · 2021",
+          section: "Talks",handler: () => {
+              window.location.href = "/talks/2021-01-01-universidad-de-chile-phd-students/";
+            },},{id: "talks-approximation-of-multivariate-functions",
+          title: 'Approximation of multivariate functions',
+          description: "CEMRACS 2021: Data assimilation and model reduction · Marseille, France · Jul 2021",
+          section: "Talks",handler: () => {
+              window.location.href = "/talks/2021-07-01-cemracs-2021/";
+            },},{id: "talks-modelling-air-pollution-at-a-city-scale",
+          title: 'Modelling air pollution at a city scale',
+          description: "Laboratoire Jacques-Louis Lions PhD students&#39; seminar · Paris, France · 2022",
+          section: "Talks",handler: () => {
+              window.location.href = "/talks/2022-01-01-laboratoire-jacques-louis-lions-phd/";
+            },},{id: "talks-edge-adaptive-schemes-and-machine-learning-for-high-accuracy-finite-volume-schemes",
+          title: 'Edge adaptive schemes and machine learning for high-accuracy finite volume schemes',
+          description: "Séminaire Jeunes Chercheurs de Reims · Reims, France · 2022",
+          section: "Talks",handler: () => {
+              window.location.href = "/talks/2022-01-02-seminaire-jeunes-chercheurs-de-reims/";
+            },},{id: "talks-edge-adaptive-schemes-and-machine-learning",
+          title: 'Edge adaptive schemes and machine learning',
+          description: "Curves and Surfaces 2022 · Arcachon, France · Jun 2022",
+          section: "Talks",handler: () => {
+              window.location.href = "/talks/2022-06-01-curves-and-surfaces-2022/";
+            },},{id: "talks-reduced-models-and-machine-learning-mini-course-and-edge-adaptive-schemes-talk",
+          title: 'Reduced models and machine learning (mini-course) and edge adaptive schemes (talk)',
+          description: "YAMC: Second Conference of Young Applied Mathematicians · Arenzano, Italy · Sep 2022",
+          section: "Talks",handler: () => {
+              window.location.href = "/talks/2022-09-01-yamc/";
+            },},{id: "talks-métodos-lineales-y-machine-learning-para-modelado-de-sistemas-físicos-mediante-ecuaciones-diferenciales",
+          title: 'Métodos lineales y machine learning para modelado de sistemas físicos mediante ecuaciones diferenciales...',
+          description: "Instituto de Tecnologías Emergentes y Ciencias Aplicadas (ITECA) seminar · Buenos Aires, Argentina · 2023",
+          section: "Talks",handler: () => {
+              window.location.href = "/talks/2023-01-01-instituto-de-tecnologias-emergentes-y/";
+            },},{id: "talks-modeling-air-pollution-at-a-city-scale",
+          title: 'Modeling air pollution at a city scale',
+          description: "Math 2 Product (M2P) 2023 · Taormina, Italy · May 2023",
+          section: "Talks",handler: () => {
+              window.location.href = "/talks/2023-05-01-math-2-product-m2p-2023/";
+            },},{id: "talks-linear-and-non-linear-schemes-for-forward-model-reduction",
+          title: 'Linear and non-linear schemes for forward model reduction',
+          description: "CEMRACS 2023: Scientific Machine Learning · Marseille, France · Jul 2023",
+          section: "Talks",handler: () => {
+              window.location.href = "/talks/2023-07-01-cemracs-2023/";
+            },},{id: "talks-non-linear-subcell-reconstruction",
+          title: 'Non-linear subcell reconstruction',
+          description: "ICIAM 2023 · Tokyo, Japan · Aug 2023",
+          section: "Talks",handler: () => {
+              window.location.href = "/talks/2023-08-01-iciam-2023/";
+            },},{id: "talks-edge-adaptive-schemes-and-machine-learning",
+          title: 'Edge adaptive schemes and machine learning',
+          description: "ICOSAHOM 2023 · Seoul, South Korea · Aug 2023",
+          section: "Talks",handler: () => {
+              window.location.href = "/talks/2023-08-02-icosahom-2023/";
+            },},{id: "talks-model-reduction-for-forward-simulation-and-inverse-problems-towards-non-linear-approaches",
+          title: 'Model reduction for forward simulation and inverse problems: towards non-linear approaches',
+          description: "PhD thesis defense, Sorbonne Université · Paris, France · 6 May 2024",
+          section: "Talks",handler: () => {
+              window.location.href = "/talks/2024-05-06-phd-thesis-defense-sorbonne-universite/";
+            },},{id: "talks-high-order-recovery-of-geometric-interfaces-from-cell-average-data",
+          title: 'High order recovery of geometric interfaces from cell-average data',
+          description: "Lions-Magenes Days 2024 · Pavia, Italy · 22 May 2024",
+          section: "Talks",handler: () => {
+              window.location.href = "/talks/2024-05-22-lions-magenes-days-2024/";
+            },},{id: "talks-non-linear-inverse-problems-and-applications-to-image-reconstruction",
+          title: 'Non-linear inverse problems and applications to image reconstruction',
+          description: "Séminaire de mathématiques appliquées, Laboratoire de Mathématiques Jean Leray · Nantes, France · 15 Oct 2024",
+          section: "Talks",handler: () => {
+              window.location.href = "/talks/2024-10-15-seminaire-de-mathematiques-appliquees/";
+            },},{id: "talks-natural-gradient-descent-with-momentum",
+          title: 'Natural gradient descent with momentum',
+          description: "SMAI 2025 — minisymposium on scientific machine learning · Carcans, France · Jun 2025",
+          section: "Talks",handler: () => {
+              window.location.href = "/talks/2025-06-01-smai-2025/";
+            },},{id: "talks-natural-gradient-descent-with-momentum",
+          title: 'Natural gradient descent with momentum',
+          description: "Workshop in honour of Albert Cohen · Paris, France · Jul 2025",
+          section: "Talks",handler: () => {
+              window.location.href = "/talks/2025-07-01-workshop-in-honour-of-albert-cohen/";
+            },},{id: "talks-natural-gradient-descent-with-momentum",
+          title: 'Natural gradient descent with momentum',
+          description: "ENUMATH 2025 — minisymposium on optimization for scientific machine learning · Heidelberg, Germany · 4 Sep 2025",
+          section: "Talks",handler: () => {
+              window.location.href = "/talks/2025-09-04-enumath-2025/";
+            },},{id: "talks-natural-gradient-descent-with-momentum",
+          title: 'Natural gradient descent with momentum',
+          description: "Séminaire d&#39;Analyse Numérique et Calcul Scientifique · Besançon, France · Oct 2025",
+          section: "Talks",handler: () => {
+              window.location.href = "/talks/2025-10-01-seminaire-d-analyse-numerique-et-calcul/";
+            },},{id: "talks-natural-gradient-descent-with-momentum-for-physics-informed-learning",
+          title: 'Natural gradient descent with momentum for physics informed learning',
+          description: "MORTech 2025 · Zaragoza, Spain · 27 Nov 2025",
+          section: "Talks",handler: () => {
+              window.location.href = "/talks/2025-11-27-mortech-2025/";
+            },},{id: "talks-natural-gradient-descent-with-momentum",
+          title: 'Natural gradient descent with momentum',
+          description: "Séminaire de mathématiques appliquées, Laboratoire de Mathématiques Jean Leray · Nantes, France · 13 Jan 2026",
+          section: "Talks",handler: () => {
+              window.location.href = "/talks/2026-01-13-seminaire-de-mathematiques-appliquees/";
+            },},{id: "talks-natural-gradient-descent-with-momentum-for-physics-informed-learning",
+          title: 'Natural gradient descent with momentum for physics informed learning',
+          description: "Congrès des Jeunes Chercheur·e·s en Mathématiques Appliquées (CJC-MA 2026) · France · Mar 2026",
+          section: "Talks",handler: () => {
+              window.location.href = "/talks/2026-03-01-congres-des-jeunes-chercheures-en/";
+            },},{id: "teachings-complex-networks-applied-to-social-and-biological-systems",
+          title: 'Complex Networks Applied to Social and Biological Systems',
+          description: "Teaching assistant at the Physics Department of the Universidad de Buenos Aires.",
+          section: "Teachings",handler: () => {
+              window.location.href = "/teachings/2018-complex-networks/";
+            },},{id: "teachings-electricity-and-magnetism",
+          title: 'Electricity and Magnetism',
+          description: "Teaching assistant at the Physics Department of the Universidad de Buenos Aires.",
+          section: "Teachings",handler: () => {
+              window.location.href = "/teachings/2018-electricity-and-magnetism/";
+            },},{id: "teachings-optics-and-thermodynamics",
+          title: 'Optics and Thermodynamics',
+          description: "Teaching assistant at the Physics Department of the Universidad de Buenos Aires.",
+          section: "Teachings",handler: () => {
+              window.location.href = "/teachings/2018-optics-and-thermodynamics/";
+            },},{id: "teachings-python-for-mathematics",
+          title: 'Python for Mathematics',
+          description: "Teaching assistant for the course &quot;Python pour les mathématiques&quot; at Sorbonne Université.",
+          section: "Teachings",handler: () => {
+              window.location.href = "/teachings/2023-python-for-mathematics/";
+            },},{
+        id: 'social-email',
+        title: 'email',
+        section: 'Socials',
+        handler: () => {
+          window.open("mailto:%61%67%75%73%74%69%6E.%73%6F%6D%61%63%61%6C@%65%6E%70%63.%66%72", "_blank");
+        },
+      },{
+        id: 'social-github',
+        title: 'GitHub',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://github.com/agussomacal", "_blank");
+        },
+      },{
+        id: 'social-scholar',
+        title: 'Google Scholar',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://scholar.google.com/citations?user=qCuaX-oAAAAJ", "_blank");
+        },
+      },{
+        id: 'social-orcid',
+        title: 'ORCID',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://orcid.org/0000-0002-0971-470X", "_blank");
+        },
+      },{
+        id: 'social-cv',
+        title: 'CV',
+        section: 'Socials',
+        handler: () => {
+          window.open("/assets/rendercv/rendercv_output/Agustin_Somacal_CV.pdf", "_blank");
+        },
+      },{
+      id: 'light-theme',
+      title: 'Change theme to light',
+      description: 'Change the theme of the site to Light',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("light");
+      },
+    },
+    {
+      id: 'dark-theme',
+      title: 'Change theme to dark',
+      description: 'Change the theme of the site to Dark',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("dark");
+      },
+    },
+    {
+      id: 'system-theme',
+      title: 'Use system default theme',
+      description: 'Change the theme of the site to System Default',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("system");
+      },
+    },];
+
+</script> <script src="/assets/al_search/js/shortcut-key.js"></script> <script defer src="/assets/al_email_protect/js/email-protect.js"></script> </body> </html>
